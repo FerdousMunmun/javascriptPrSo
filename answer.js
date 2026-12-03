@@ -91,3 +91,49 @@ verdict = "Almost Impossible";
 
 return `Need ${runsNeeded} runs in ${ballsLeft} balls | ${verdict}`;
 };
+
+// Problem 1: Swap Two Variables  [Easy]
+// Description: Write a function that swaps the values of two variables without using a third variable.
+// Example:
+// Input: a = 5, b = 10Output: a = 10, b = 5
+// Hint: Try using destructuring or arithmetic operators.
+
+
+
+//*Day 1 — Variables, Data Types & Operators
+
+
+//*destructuring
+function swap (x,y){
+    [x,y] = [x,y]
+    return (x,y)
+
+}
+
+console.log(swap(5,10))
+
+//*arithmathic
+
+let a  = 5;
+let b = 10;
+
+
+a = a+b;
+b = a-b;
+a = a-b;
+
+console.log("a",a)
+console.log("b", b)
+
+// *Problem 2: Check Even or Odd  [Easy]
+// Description: Write a function isEven(n) that returns true if a number is even, and false if it is odd.
+// Example:
+// Input: 4  → Output: trueInput: 7  → Output: false
+// Hint: Use the modulus (%) operator.
+
+
+function isEven(n){
+    return n%2 === 0
+}
+
+co
