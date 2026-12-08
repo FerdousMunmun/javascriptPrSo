@@ -228,3 +228,39 @@ function checkSign(n){
 console.log(checkSign(-5))
 console.log(checkSign(0))
 console.log(checkSign(10))
+
+
+// *Day 2 — Strings & String Methods
+ 
+// Problem 6: Reverse a String  [Easy]
+// Description: Write a function reverseString(str) that returns the reverse of a given string.
+// Example:
+// Input: 'hello'   → Output: 'olleh'Input: 'world'   → Output: 'dlrow'
+
+
+function reverseString(str){
+    return str.split("").reverse().join("")
+};
+
+
+console.log(reverseString("hello"));
+
+//for loop dea
+
+
+
+function reverseString2(str){
+    let reversed = "";
+
+
+    for(let i = str.length-1; i >= 0; i--){
+        reversed += str[i]
+
+        
+    }
+
+return reversed
+
+}
+
+console.log(reverseString2("hello"))
