@@ -288,6 +288,16 @@ return count
 }
 
 
-console.log(countVowels("Typescript"));
+// console.log(countVowels("Typescript"));
 
 
+//: Alternative Method — match() + Regex
+
+function countVowels2(str){
+    const result = str.match(/[aeiou]/gi)
+
+    return result? result.length: 0
+}
+
+
+console.log(countVowels2("typescript"))
