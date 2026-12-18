@@ -104,26 +104,39 @@ return `Need ${runsNeeded} runs in ${ballsLeft} balls | ${verdict}`;
 
 
 //*destructuring
-function swap (x,y){
-    [x,y] = [x,y]
-    return (x,y)
+// function swap (x,y){
+//     [x,y] = [x,y]
+//     return (x,y)
 
+
+
+
+function swap(x,y){
+    [x, y] = [x, y]
+    return(x,y)
 }
 
 console.log(swap(5,10))
 
 //*arithmathic
 
-let a  = 5;
-let b = 10;
+// let a  = 5;
+// let b = 10;
 
 
-a = a+b;
-b = a-b;
-a = a-b;
+// a = a+b;
+// b = a-b;
+// a = a-b;
 
-console.log("a",a)
-console.log("b", b)
+// console.log("a",a)
+// console.log("b", b)
+
+
+
+
+
+
+
 
 // *Problem 2: Check Even or Odd  [Easy]
 // Description: Write a function isEven(n) that returns true if a number is even, and false if it is odd.
@@ -132,13 +145,15 @@ console.log("b", b)
 // Hint: Use the modulus (%) operator.
 
 
-function isEven(n){
-    return n % 2 ===0
-}
+// function isEven(n){
+//     return n % 2 ===0
+// }
 
-console.log(isEven(4));
-console.log(isEven(7));
-console.log(isEven(10));
+// console.log(isEven(4));
+// console.log(isEven(7));
+// console.log(isEven(10));
+
+
 
 
 // *Problem 3: Find the Largest of Three Numbers  [Easy]
@@ -153,6 +168,8 @@ function largest(a,b,c){
 }
 
 console.log(largest(3,7,5))
+
+
 
 
 // if-else
@@ -174,6 +191,9 @@ console.log(largest(3,7,5))
     console.log(largestnum(10,20,30))
 
 
+
+
+
     //*Problem 4: Celsius to Fahrenheit  [Easy]
 // Description: Write a function toFahrenheit(celsius) that converts a Celsius temperature to Fahrenheit.
 // Example:
@@ -181,16 +201,18 @@ console.log(largest(3,7,5))
 // Hint: Formula: (C × 9/5) + 32
 
 
-function toFahrenheit ( celsius){
-    return (celsius * 9/5)+32
+// function toFahrenheit ( celsius){
+//     return (celsius * 9/5)+32
+// }
+
+// console.log(toFahrenheit(100))
+
+function toFahrenheit(celsius){
+    return (celsius * 9/5) + 32
 }
 
-console.log(toFahrenheit(100))
 
-
-
-
-
+console.log(toFahrenheit(90))
 
 //*Problem 5: Check Positive, Negative or Zero  [Easy]
 // Description: Write a function checkSign(n) that returns 'positive', 'negative', or 'zero' based on the value of n.
@@ -445,6 +467,9 @@ function findMax(arr){
 }
 
 
+
+
+
 console.log(findMax([3, 1, 7, 2, 9]));
 
 
@@ -463,3 +488,22 @@ function findMax2(arr){
 console.log(findMax([3, 1, 7, 2, 9]));
 console.log(findMax([10, 50, 20]));
 console.log(findMax([-10, -5, -20]));
+
+
+
+//*Problem 13: Remove Duplicates from Array  [Easy]
+// Description: Write a function removeDuplicates(arr) that returns a new array with duplicate values removed.
+// Example:
+// Input: [1, 2, 2, 3, 3, 4]  → Output: [1, 2, 3, 4]
+// Hint: Use Set or filter() with indexOf().
+
+
+function removeDuplicates(arr) {
+  return [...new Set(arr)];
+}
+
+
+
+console.log(removeDuplicates([1, 2, 2, 3, 3, 4]));
+// Output: [1, 2, 3, 4]
+
