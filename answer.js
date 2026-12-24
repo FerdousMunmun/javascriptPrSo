@@ -535,3 +535,27 @@ console.log(flattenArray([1, [2, 3], [4, 5]]));
  const inputnum = [4, [5,6], [7,8]];
 
  console.log(flattenArray2(inputnum))
+
+
+ //*Problem 15: Chunk an Array  [Medium]
+// Description: Write a function chunkArray(arr, size) that splits an array into chunks of a given size.
+// Example:
+// Input: [1,2,3,4,5], 2  → Output: [[1,2],[3,4],[5]]
+// Hint: Use a while loop with slice().
+function chunkArray(arr, size) {
+  if (size <= 0) return []; // Edge case: prevent infinite loop
+
+  const result = [];
+  let i = 0;
+
+  while (i < arr.length) {
+    result.push(arr.slice(i, i + size));
+    i += size;
+  }
+
+  return result;
+}
+
+// Example usage:
+console.log(chunkArray([1, 2, 3, 4, 5], 2));
+// Output: [[1, 2], [3, 4], [5]]
