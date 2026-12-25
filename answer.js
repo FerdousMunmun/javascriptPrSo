@@ -559,3 +559,35 @@ function chunkArray(arr, size) {
 // Example usage:
 console.log(chunkArray([1, 2, 3, 4, 5], 2));
 // Output: [[1, 2], [3, 4], [5]]
+
+
+
+ 
+//*Day 4 — Objects & Loops
+ 
+//Problem 16: Count Object Properties  [Easy]
+// Description: Write a function countProperties(obj) that returns the number of properties in an object.
+// Example:
+// Input: {a: 1, b: 2, c: 3}  → Output: 3
+// Hint: Use Object.keys().length.
+
+
+function countProperties(obj) {
+  return Object.keys(obj).length;
+}
+
+// Example
+console.log(countProperties({ a: 1, b: 2, c: 3 })); // 3
+
+
+
+function countPropertiesLoop(obj) {
+  let count = 0;
+  for (const key in obj) {
+    if (Object.prototype.hasOwnProperty.call(obj, key)) {
+      count++;
+    }
+  }
+  return count;
+}
+
