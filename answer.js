@@ -596,3 +596,18 @@ function countPropertiesLoop(obj) {
 // Example:
 // Input: {a:1}, {b:2}  → Output: {a:1, b:2}
 // Hint: Use the spread operator or Object.assign().
+
+
+function mergeObjects(obj1, obj2) {
+  return { ...obj1, ...obj2 };
+}
+
+// Example
+console.log(mergeObjects({ a: 1 }, { b: 2 })); // { a: 1, b: 2 }
+console.log(mergeObjects({ a: 1, b: 2 }, { b: 99, c: 3 })); // { a: 1, b: 99, c: 3 }
+
+
+//Alternative
+function mergeObjects(obj1, obj2) {
+  return Object.assign({}, obj1, obj2);
+}
