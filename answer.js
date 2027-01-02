@@ -706,3 +706,36 @@ function factorial(n) {
 // Examples
 console.log(factorial(5)); // Output: 120
 console.log(factorial(0)); // Output: 1
+
+ 
+//*Problem 22: Fibonacci Sequence  [Easy]
+// Description: Write a function fibonacci(n) that returns the nth number in the Fibonacci sequence.
+// Example:
+// Input: 6  → Output: 8 (0,1,1,2,3,5,8...)
+// Hint: Try both iterative and recursive approaches.
+
+
+//1.iterative Approach (Recommended)
+function fibonacci(n) {
+  if (n < 0) throw new RangeError("n must be non-negative");
+  if (n <= 1) return n;
+
+  let prev = 0;
+  let curr = 1;
+
+  for (let i = 2; i <= n; i++) {
+    const next = prev + curr;
+    prev = curr;
+    curr = next;
+  }
+
+  return curr;
+}
+
+
+//2. Recursive Approaches
+function fibonacciRecursive(n) {
+  if (n < 0) throw new RangeError("n must be non-negative");
+  if (n <= 1) return n;
+  return fibonacciRecursive(n - 1) + fibonacciRecursive(n - 2);
+}
